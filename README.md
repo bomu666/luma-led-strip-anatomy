@@ -60,6 +60,7 @@ npm run preview  # 本地预览 dist/
 │  ├─ data.js                  默认配置、字段定义、派生数量与 BOM 生成
 │  ├─ styles.css               视觉系统、场景细节、交互与响应式样式
 │  ├─ main.jsx
+│  ├─ assets/fonts/            自托管字体子集（约 165 KB，附 OFL 许可）
 │  └─ components/
 │     ├─ StripScene.jsx        灯带场景、分层拆解、点选命中与动态尺寸
 │     ├─ Inspector.jsx         规格面板与可编辑字段

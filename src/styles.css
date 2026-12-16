@@ -1,3 +1,36 @@
+/* ---------- Self-hosted, text-subset webfonts ---------- */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('./assets/fonts/manrope-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'LUMA Sans SC';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('./assets/fonts/luma-sans-sc.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'LUMA Serif SC';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('./assets/fonts/luma-serif-sc.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url('./assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+}
+
 /* ---------- Tokens ---------- */
 :root {
   --paper: #ece7dd;
@@ -15,9 +48,9 @@
   --amber: #ffb867;
   --glow: #ffbe74;
   --glow-rgb: 255, 190, 116;
-  --sans: 'Manrope Variable', 'Noto Sans SC Variable', 'Microsoft YaHei', sans-serif;
-  --serif: 'Noto Serif SC Variable', 'Songti SC', 'SimSun', serif;
-  --mono: 'JetBrains Mono Variable', 'Cascadia Mono', Consolas, monospace;
+  --sans: 'Manrope', 'LUMA Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif;
+  --serif: 'LUMA Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+  --mono: 'JetBrains Mono', 'Cascadia Mono', Consolas, monospace;
 }
 
 * {
